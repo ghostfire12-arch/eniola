@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Money Transfer App</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            margin: 0;
+            background: #f4f6f8;
+        }
+
+        .container {
+            max-width: 500px;
+            margin: 50px auto;
+            background: #fff;
+            padding: 30px;
+            border-radius: 10px;
+            box-sizing: 0 0 12px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            text-align: center;
+            color: #2c3e50;
+        }
+
+        form {
+            display: grid;
+            gap: 15px;
+        }
+
+        input,
+        button {
+            padding: 10px;
+            font-size: 16px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+        }
+
+        button {
+            background: #3498db;
+
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container" id="registerpage">
+<h2>Register</h2>
+<form id="registerform">
+    <input type="text" id="regusername" placeholder="username" required>
+    <input type="password" id="regpassword" placeholder="password"required>
+    <div class="error" id="regError"></div>
+</form>
+    </div>
+</body>
+
+</html>

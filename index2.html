@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        @keyframes bounce{
+            0%, 100% {
+                transform: translatey(0)
+            }
+            50% {
+                transform:translatey(-10px)
+            }
+        }
+        .bounce-button {
+            background-color: #2196f3;
+            color: white;
+            padding: 12px 24px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            animation: bounce is infinite;
+        }
+    </style>
+    <button class="bounce-button">bounce</button>
+</body>
+</html>

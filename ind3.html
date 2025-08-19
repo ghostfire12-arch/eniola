@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DreamHome Real Estate</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      margin: 0;
+      background: #f5f6fa;
+      color: #222;
+    }
+    header {
+      background: #273c75;
+      color: #fff;
+      padding: 30px 0 20px 0;
+      text-align: center;
+    }
+    nav {
+      background: #fff;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      padding: 12px 0;
+    }
+    nav a {
+      color: #273c75;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+    nav a:hover {
+      color: #4078c0;
+    }
+    .hero {
+      background: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1200&q=80') center/cover no-repeat;
+      color: #fff;
+      padding: 80px 20px;
+      text-align: center;
+      position: relative;
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(39,60,117,0.5);
+      z-index: 1;
+    }
+    .hero-content {
+      position: relative;
+      z-index: 2;
+    }
+    .hero h1 {
+      font-size: 2.8rem;
+      margin-bottom: 10px;
+    }
+    .hero p {
+      font-size: 1.3rem;
+      margin-bottom: 20px;
+    }
+    .btn {
+      background: #273c75;
+      color: #fff;
+      padding: 12px 28px;
+      border: none;
+      border-radius: 6px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    .btn:hover {
+      background: #4078c0;
+    }
+    .section {
+      max-width: 1200px;
+      margin: 40px auto;
+      padding: 20px;
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 0 12px rgba(0,0,0,0.06);
+    }
+    .section h2 {
+      color: #273c75;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+    .properties {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 30px;
+      justify-content: center;
+    }
+    .property-card {
+      background: #f5f6fa;
+      border-radius: 7px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+      width: 320px;
+      margin-bottom: 20px;
+      overflow: hidden;
+      transition: transform 0.2s;
+    }
+    .property-card:hover {
+      transform: translateY(-6px) scale(1.03);
+      box-shadow: 0 8px 24px rgba(39,60,117,0.12);
+    }
+    .property-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      display: block;
+    }
+    .property-info {
+      padding: 18px;
+    }
+    .property-info h3 {
+      margin: 0 0 8px 0;
+      color: #4078c0;
+    }
+    .property-info p {
+      margin: 0 0 10px 0;
+      color: #444;
+      font-size: 1rem;
+    }
+    .property-info .price {
+      color: #27ae60;
+      font-weight: bold;
+      font-size: 1.1rem;
+    }
+    .contact-section {
+      text-align: center;
+      padding: 30px 0 10px 0;
+    }
+    .contact-section p {
+      margin: 8px 0;
+    }
+    footer {
+      background: #273c75;
+      color: #fff;
+      text-align: center;
+      padding: 18px 0;
+      margin-top: 40px;
+    }
+    @media (max-width: 900px) {
+      .properties {
+        flex-direction: column;
+        align-items: center;
+      }
+      .property-card {
+        width: 90%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>DreamHome Real Estate</h1>
+    <p>Find your perfect home with us</p>
+  </header>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Buy</a>
+    <a href="#">Rent</a>
+    <a href="#">Agents</a>
+    <a href="#">Contact</a>
+  </nav>
+  <div class="hero">
+    <div class="hero-content">
+      <h1>Discover Your Dream Home</h1>
+      <p>Browse the best properties in your city. Modern, affordable, and luxurious homes for every lifestyle.</p>
+      <button class="btn">View Listings</button>
+    </div>
+  </div>
+  <div class="section">
+    <h2>Featured Properties</h2>
+    <div class="properties">
+      <div class="property-card">
+        <img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994?auto=format&fit=crop&w=600&q=80" alt="Modern Apartment">
+        <div class="property-info">
+          <h3>Modern Apartment</h3>
+          <p>2 Beds • 2 Baths • 1200 sqft<br>Downtown City</p>
+          <div class="price">$350,000</div>
+        </div>
+      </div>
+      <div class="property-card">
+        <img src="https://images.unsplash.com/photo-1507089947368-19c1da9775ae?auto=format&fit=crop&w=600&q=80" alt="Family House">
+        <div class="property-info">
+          <h3>Family House</h3>
+          <p>4 Beds • 3 Baths • 2500 sqft<br>Suburban Area</p>
+          <div class="price">$550,000</div>
+        </div>
+      </div>
+      <div class="property-card">
+        <img src="https://images.unsplash.com/photo-1460518451285-97b6aa326961?auto=format&fit=crop&w=600&q=80" alt="Luxury Villa">
+        <div class="property-info">
+          <h3>Luxury Villa</h3>
+          <p>5 Beds • 5 Baths • 4000 sqft<br>Beachside</p>
+          <div class="price">$1,200,000</div>
+        </div>
+      </div>
+      <div class="property-card">
+        <img src="https://images.unsplash.com/photo-1512918728675-ed5a9ecdebfd?auto=format&fit=crop&w=600&q=80" alt="Cozy Cottage">
+        <div class="property-info">
+          <h3>Cozy Cottage</h3>
+          <p>3 Beds • 2 Baths • 1500 sqft<br>Mountain View</p>
+          <div class="price">$420,000</div>
+        </div>
+      </div>
+      <div class="property-card">
+        <img src="https://images.unsplash.com/photo-1472224371017-08207f84aaae?auto=format&fit=crop&w=600&q=80" alt="Urban Loft">
+        <div class="property-info">
+          <h3>Urban Loft</h3>
+          <p>1 Bed • 1 Bath • 900 sqft<br>City Center</p>
+          <div class="price">$280,000</div>
+        </div>
+      </div>
+      <div class="property-card">
+        <img src="https://images.unsplash.com/photo-1432888498266-38ffec3eaf0a?auto=format&fit=crop&w=600&q=80" alt="Country House">
+        <div class="property-info">
+          <h3>Country House</h3>
+          <p>4 Beds • 3 Baths • 2200 sqft<br>Countryside</p>
+          <div class="price">$390,000</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <h2>Featured Properties</h2>
+    <div class="properties">
+      <div class="property-card">
+        <img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994?auto=format&fit=crop&w=600&q=80" alt="Modern Apartment">
+        <div class="property-info">
+          <h3>Modern Apartment</h3>
+          <p>2 Beds • 2 Baths • 1200 sqft<br>Downtown City</p>
+          <div class="price">$350,000</div>
+        </div>
+      </div>
+      <div class="property-card">
+        <img src="https://images.unsplash.com/photo-1507089947368-19c1da9775ae?auto=format&fit=crop&w=600&q=80" alt="Family House">
+        <div class="property-info">
+          <h3>Family House</h3>
+          <p>4 Beds • 3 Baths • 2500 sqft<br>Suburban Area</p>
+          <div class="price">$550,000</div>
+        </div>
+      </div>
+      <div class="property-card">
+        <img src="https://images.unsplash.com/photo-1460518451285-97b6aa326961?auto=format&fit=crop&w=600&q=80" alt="Luxury Villa">
+        <div class="property-info">
+          <h3>Luxury Villa</h3>
+          <p>5 Beds • 5 Baths • 4000 sqft<br>Beachside</p>
+          <div class="price">$1,200,000</div>
+        </div>
+      </div>
+      <div class="property-card">
+        <img src="https://images.unsplash.com/photo-1512918728675-ed5a9ecdebfd?auto=format&fit=crop&w=600&q=80" alt="Cozy Cottage">
+        <div class="property-info">
+          <h3>Cozy Cottage</h3>
+          <p>3 Beds • 2 Baths • 1500 sqft<br>Mountain View</p>
+          <div class="price">$420,000</div>
+        </div>
+      </div>
+      <div class="property-card">
+        <img src="https://images.unsplash.com/photo-1472224371017-08207f84aaae?auto=format&fit=crop&w=600&q=80" alt="Urban Loft">
+        <div class="property-info">
+          <h3>Urban Loft</h3>
+          <p>1 Bed • 1 Bath • 900 sqft<br>City Center</p>
+          <div class="price">$280,000</div>
+        </div>
+      </div>
+      <div class="property-card">
+        <img src="https://images.unsplash.com/photo-1432888498266-38ffec3eaf0a?auto=format&fit=crop&w=600&q=80" alt="Country House">
+        <div class="property-info">
+          <h3>Country House</h3>
+          <p>4 Beds • 3 Baths • 2200 sqft<br>Countryside</p>
+          <div class="price">$390,000</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="section contact-section">
+    <h2>Contact Us</h2>
+    <p><strong>Email:</strong> info@dreamhome.com</p>
+    <p><strong>Phone:</strong>08145114800</p>
+    <p><strong>Address:</strong> lekki-phase(2), Your City</p>
+  </div>
+  <footer>
+    &copy; 2025 DreamHome Real Estate. All rights reserved.
+</html>
